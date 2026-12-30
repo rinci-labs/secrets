@@ -10,7 +10,7 @@
     "deploy": "bun run build && wrangler pages deploy dist"
   },
   "dependencies": {
-    "@rinci/brand": "^0.1.0",
+    "@rinci/brand": "^0.2.0",
     "@rinci/secrets": "workspace:*",
     "astro": "^7.4.0"
   },
