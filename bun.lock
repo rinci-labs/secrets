@@ -12,7 +12,7 @@
     "apps/site": {
       "name": "@rinci/secrets-site",
       "dependencies": {
-        "@rinci/brand": "^0.1.0",
+        "@rinci/brand": "^0.2.0",
         "@rinci/secrets": "workspace:*",
         "astro": "^7.4.0",
       },
@@ -28,7 +28,7 @@
     },
     "packages/secrets": {
       "name": "@rinci/secrets",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "bin": {
         "rinci-secrets": "./dist/cli.js",
         "rsec": "./dist/cli.js",
@@ -382,7 +382,7 @@
 
     "@resvg/resvg-js-win32-x64-msvc": ["@resvg/resvg-js-win32-x64-msvc@2.6.2", "", { "os": "win32", "cpu": "x64" }, "sha512-ZXtYhtUr5SSaBrUDq7DiyjOFJqBVL/dOBN7N/qmi/pO0IgiWW/f/ue3nbvu9joWE5aAKDoIzy/CxsY0suwGosQ=="],
 
-    "@rinci/brand": ["@rinci/brand@0.1.0", "", { "peerDependencies": { "astro": ">=5", "react": ">=18", "tailwindcss": ">=4" }, "optionalPeers": ["astro", "react", "tailwindcss"] }, "sha512-umjt8mR30QfFnOeY5VyDZvLvh5IZYZuRB7B83ulhQ9KzMlhezHjW7fcanv76g9scRYzBJefvgQBaOhupPs7A6g=="],
+    "@rinci/brand": ["@rinci/brand@0.2.0", "", { "peerDependencies": { "astro": ">=5", "react": ">=18", "tailwindcss": ">=4" }, "optionalPeers": ["astro", "react", "tailwindcss"] }, "sha512-xQxvNxcH0VToAM5QBX+9Mu3SESHsLnMoxwcoNwKCg17joToMdEDgkaiBRDEUmv9X0tkIoc1DVs2ITeaWuKjIDA=="],
 
     "@rinci/secrets": ["@rinci/secrets@workspace:packages/secrets"],
 
